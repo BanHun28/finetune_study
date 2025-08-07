@@ -1,0 +1,40 @@
+# LLM Fine-tuning Requirements
+# 핵심 패키지 종속성
+
+# PyTorch (Apple Silicon 지원)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Hugging Face 생태계
+transformers>=4.31.0
+datasets>=2.14.0
+tokenizers>=0.13.0
+huggingface-hub>=0.16.0
+
+# PEFT (Parameter Efficient Fine-Tuning)
+peft>=0.4.0
+
+# TRL (Transformer Reinforcement Learning)
+trl>=0.4.7
+
+# 가속화 및 최적화
+accelerate>=0.21.0
+
+# bitsandbytes (선택적 - 애플 실리콘에서는 제한적 지원)
+# 기본 버전에서만 필요하며, 애플 실리콘 버전에서는 주석 처리
+bitsandbytes>=0.40.2
+
+# 추가 유용한 패키지들
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# 시각화 및 모니터링
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tqdm>=4.65.0
+
+# 개발 및 디버깅 도구
+jupyter>=1.0.0
+ipykernel>=6.25.0

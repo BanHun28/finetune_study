@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+llm_finetuning_env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# Model files (큰 파일들)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pb
+
+# 체크포인트 폴더 전체 제외
+results/checkpoint-*/
+
+# 로그 파일 (필요시 추적 가능)
+logs/*.log
+logs/*.json
+
+# 임시 파일
+*.tmp
+*.temp
+*.bak
+*.backup
+*.cache
+
+# 훈련 중 생성되는 대용량 파일
+results/checkpoint-*/optimizer.pt
+results/checkpoint-*/rng_state.pth
+results/checkpoint-*/scheduler.pt
+
+# Hugging Face 캐시
+.cache/
+huggingface/
+~/.cache/huggingface/
+
+# 환경 변수 파일
+.env
+.env.local
+
+# 패키지 관리
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 테스트 관련
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.hypothesis/
+
+# 문서 빌드
+docs/_build/
+docs/.doctrees/
+
+# 배포 관련
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# 기타
+*.orig
+.git/
+.gitattributes

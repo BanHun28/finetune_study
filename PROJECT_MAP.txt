@@ -1,0 +1,89 @@
+================================================================================
+                    LLM FINE-TUNING PROJECT STRUCTURE MAP
+================================================================================
+
+📦 Extra Part - LLMs/
+│
+├── 📚 [DOCUMENTATION]
+│   ├── README.md                                     # 메인 프로젝트 문서 (한국어)
+│   └── docs/                                         # 추가 문서
+│       ├── PROJECT_STRUCTURE.md                     # 파일별 상세 설명
+│       ├── USAGE_GUIDE.md                          # 사용 가이드
+│       └── MODELS_AND_RESULTS.md                   # 모델 및 결과 설명
+│
+├── 🐍 [CORE PYTHON FILES]
+│   ├── fine_tuning_llms_with_hugging_face_partial_code.py    # 표준 버전 (NVIDIA/CPU)
+│   ├── fine_tuning_llms_apple_silicon_optimized.py          # Apple Silicon 최적화
+│   ├── compare_models.py                                    # 모델 비교 도구
+│   ├── test_model_interactive.py                           # 대화형 테스트
+│   └── quick_test.py                                       # 빠른 테스트
+│
+├── 🚀 [EXECUTION SCRIPTS]
+│   ├── run.sh                    # [MAIN] 자동 시스템 감지 및 실행
+│   ├── setup_environment.sh      # 환경 설정 스크립트
+│   ├── run_apple_silicon.sh      # Apple Silicon 전용 실행
+│   ├── run_standard.sh           # 표준 실행 (NVIDIA/CPU)
+│   ├── run_model_comparison.sh   # 모델 비교 실행
+│   ├── test_model.sh             # 모델 테스트
+│   └── activate_env.sh           # 환경 활성화 헬퍼
+│
+├── ⚙️ [CONFIGURATION]
+│   ├── requirements.txt          # Python 패키지 의존성
+│   └── .gitignore               # Git 무시 파일
+│
+├── 📓 [NOTEBOOK]
+│   └── Fine_Tuning_LLMs_with_Hugging_Face_Partial_Code.ipynb  # Jupyter 튜토리얼
+│
+├── 📊 [OUTPUTS]
+│   ├── results/                  # 학습 결과
+│   │   ├── checkpoint-50/        # 50 스텝 체크포인트
+│   │   │   ├── adapter_model.safetensors
+│   │   │   ├── adapter_config.json
+│   │   │   └── [기타 학습 파일들]
+│   │   └── checkpoint-100/       # 100 스텝 체크포인트
+│   │       ├── adapter_model.safetensors
+│   │       ├── adapter_config.json
+│   │       └── [기타 학습 파일들]
+│   │
+│   └── logs/                     # 로그 파일
+│       ├── training_log_*.log    # 학습 로그
+│       └── detailed_analysis_*.json  # 분석 결과
+│
+├── 🔧 [ENVIRONMENT]
+│   └── llm_finetuning_env/      # Python 가상환경 (Git 제외)
+│
+└── 📄 PROJECT_MAP.txt            # 이 파일
+
+================================================================================
+                              QUICK REFERENCE
+================================================================================
+
+🎯 시작하기:           ./run.sh
+📖 프로젝트 이해:      docs/PROJECT_STRUCTURE.md
+🚀 사용법:            docs/USAGE_GUIDE.md
+🤖 모델 정보:         docs/MODELS_AND_RESULTS.md
+💬 대화 테스트:       python test_model_interactive.py
+📊 모델 비교:         ./run_model_comparison.sh
+
+================================================================================
+                              FILE CATEGORIES
+================================================================================
+
+[실행 파일] - 직접 실행 가능한 스크립트
+- run.sh, setup_environment.sh, run_apple_silicon.sh, run_standard.sh
+- test_model.sh, run_model_comparison.sh
+
+[Python 코드] - 핵심 기능 구현
+- 파인튜닝: fine_tuning_llms_*.py
+- 테스트: test_model_interactive.py, quick_test.py, compare_models.py
+
+[설정 파일] - 프로젝트 구성
+- requirements.txt, .gitignore
+
+[문서] - 프로젝트 이해 및 사용
+- README.md, docs/*.md
+
+[결과물] - 학습 산출물
+- results/checkpoint-*/, logs/*.log
+
+================================================================================
